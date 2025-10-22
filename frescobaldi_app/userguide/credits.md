@@ -85,8 +85,7 @@ The following people contributed to {appname}:
 :  !Manuel A. Vázquez
 
 {lang_pt_br}:
-:  !Édio Mazera,
-    Arnaldo Russo
+:  !Édio Mazera
 
 {lang_uk}:
 :  !Dmytro O. Redchuk
