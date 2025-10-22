@@ -5,7 +5,7 @@ ChangeLog of Frescobaldi, http://www.frescobaldi.org/
 Changes in 2.17 -- 
 
 * Translations:
-  - updated: nl, pt_BR
+  - updated: nl
   - new (partial): Chinese Traditional, Simplified and Hong Kong by Anthony Fok
 * Improvements:
   - dont disable run button of Engrave Custom dialog for autocompile jobs
